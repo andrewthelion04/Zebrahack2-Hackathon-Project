@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitare Sprijin - ZebraHack2.0</title>
+    <link rel="stylesheet" href="css/pages/contact.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="content">
+    <header>
+        <div class="Image"><img src="../Assets/LogoHeader.png" alt="Logo"></div>
+        <div class="FirstLine">LAUNCH</div>
+        <div class="SecondLine">THE</div>
+        <div class="ThirdLine">STUDENTS</div>
+    </header>
+    <nav class="sticky-navbar">
+        <div class="nav-links">
+            <a href="home.html" class="active">Home</a>
+            <a href="registration.html">Înregistrare</a>
+            <a href="events.html">Evenimente</a>
+            <a href="aboutDoit.html">Despre DO-IT</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation">&#9776;</button>
+    </nav>
+
+    <section class="contact-request-section">
+        <main>
+            <article>
+                <h1 class="form-title">Solicită Sprijin</h1>
+                <p class="form-description">Completează formularul pentru a solicita sprijin pentru workshop-uri, evenimente sau alte activități.</p>
+
+                <form id="contact-form">
+                    <label for="name">Numele solicitantului:</label>
+                    <input type="text" id="name" name="name" placeholder="Numele solicitantului" required>
+
+                    <label for="institution">Instituție/organizație:</label>
+                    <input type="text" id="institution" name="institution" placeholder="Instituție/Organizație" required>
+
+                    <label for="support-type">Tipul de sprijin dorit:</label>
+                    <select id="support-type" name="support-type" required>
+                        <option value="" disabled selected>Alege tipul de sprijin dorit</option>
+                        <option value="workshops">Workshop-uri</option>
+                        <option value="events">Organizarea de evenimente</option>
+                        <option value="other">Altele</option>
+                    </select>
+
+                    <label for="other-support" id="other-support-label" style="display: none;">Descrie sprijinul dorit:</label>
+                    <textarea id="other-support" name="other-support" placeholder="Descrie sprijinul dorit" rows="3" style="display: none;"></textarea>
+
+                    <button type="submit">Trimite →</button>
+                </form>
+
+                <div id="confirmation-message" class="hidden">
+                    <p>Mulțumim pentru solicitare! Formularul a fost trimis cu succes.</p>
+                </div>
+
+            </article>
+        </main>
+    </section>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="section">
+            <h3>Launch Romania</h3>
+            <p>Launch Romania este cea mai mare comunitate de fondatori tech din România, creată pentru a sprijini dezvoltarea inițiativelor antreprenoriale și a ecosistemului tech la nivel național.</p>
+        </div>
+
+        <div class="section">
+            <h3>Launch the Students</h3>
+            <p>Extensia Launch Romania, creată pentru studenți, ajută tinerii să devină viitori fondatori sau inovatori în tech, oferind acces la evenimente, workshop-uri, resurse și oportunități.</p>
+        </div>
+
+        <div class="section">
+            <h3>Linkuri Utile</h3>
+            <ul>
+                <li><a href="#despre-noi">Despre Noi</a></li>
+                <li><a href="#evenimente">Evenimente</a></li>
+                <li><a href="#resurse">Resurse</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="copyright">
+        &copy; 2024 8Mustard. Toate drepturile rezervate.
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/launchcommunity/" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/launch.romania/" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/company/launch-romania/?originalSubdomain=ro" target="_blank">LinkedIn</a>
+    </div>
+</footer>
+
+<script src="javascript/contact.js"></script>
+<script src="javascript/navbar.js" defer></script>
+</body>
+</html>

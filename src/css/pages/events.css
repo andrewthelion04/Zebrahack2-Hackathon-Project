@@ -1,0 +1,211 @@
+
+.intro {
+    color: #ffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.intro h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.intro p {
+    font-size: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.event-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.event {
+    background-color: #2a72db;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 350px;
+    text-align: left;
+    color: #ffff;
+}
+
+.event h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #ffff;
+}
+
+.event p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.calendar {
+    background-color: #2a72db;
+    color: #ffff;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.calendar h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.calendar table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.1rem;
+}
+
+.calendar th, .calendar td {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.gallery {
+    text-align: center;
+    margin: 60px auto;
+    max-width: 1000px;
+    padding: 0 20px;
+}
+
+.gallery h2 {
+    color: #ffff;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-container img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.registration {
+    background-color: #2a72db;
+    color: #ffff;
+    text-align: center;
+    padding: 60px 20px;
+    border-top: 2px solid #e0e0e0;
+}
+
+.registration h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.registration p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.registration .btn {
+    display: inline-block;
+    background: linear-gradient(to right, #5EA6FF, #2A72DB);
+    color: #ffffff;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.registration .btn:hover {
+    background: linear-gradient(to right, #8BBFFF, #5EA6FF);
+    transform: scale(1.05);
+}
+
+.btn {
+    background: linear-gradient(to right, #5EA6FF, #2A72DB);
+    border: none;
+    color: #ffffff;
+    padding: 15px 25px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: linear-gradient(to right, #8BBFFF, #5EA6FF);
+    transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+    .intro h1 {
+        font-size: 2.5rem;
+    }
+    .intro p {
+        font-size: 1.2rem;
+    }
+    .event {
+        max-width: 100%;
+    }
+    .calendar h2 {
+        font-size: 1.8rem;
+    }
+    .gallery h2, .registration h2 {
+        font-size: 1.8rem;
+    }
+    .registration p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .intro h1 {
+        font-size: 2rem;
+    }
+    .intro p {
+        font-size: 1rem;
+    }
+    .event h2 {
+        font-size: 1.5rem;
+    }
+    .calendar h2 {
+        font-size: 1.5rem;
+    }
+    .gallery-container img {
+        width: 90%;
+        max-width: 300px;
+    }
+    .registration h2 {
+        font-size: 1.5rem;
+    }
+    .registration p {
+        font-size: 1rem;
+    }
+    .registration .btn {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+}

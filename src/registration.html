@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Înregistrare - Launch the Students</title>
+    <link rel="stylesheet" href="css/pages/registration.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="content">
+    <header>
+        <div class="Image"><img src="../Assets/LogoHeader.png" alt="Logo"></div>
+        <div class="FirstLine">LAUNCH</div>
+        <div class="SecondLine">THE</div>
+        <div class="ThirdLine">STUDENTS</div>
+    </header>
+    <nav class="sticky-navbar">
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="registration.html" class="active">Înregistrare</a>
+            <a href="events.html">Evenimente</a>
+            <a href="aboutDoit.html">Despre DO-IT</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation">&#9776;</button>
+    </nav>
+    <section class="text-white">
+        <main>
+            <article>
+                <h1 class="form-title">Înscrie-te în Comunitate</h1>
+                <p class="form-description">
+                    Alătură-te comunității noastre de studenți pasionați de tech și antreprenoriat.
+                    Abonează-te la actualizări și accesează grupul nostru de WhatsApp pentru a afla
+                    mai multe despre evenimente, workshop-uri și oportunități!
+                </p>
+
+                <div class="registration-section">
+                    <form id="subscription-form" class="subscription-form">
+                        <label for="email">Introdu adresa ta de email:</label>
+                        <input type="email" id="email" name="email" placeholder="exemplu@domeniu.com" required>
+                        <button type="submit" class="subscribe-btn">Abonează-te →</button>
+                    </form>
+
+                    <div id="subscription-confirmation" class="hidden">
+                        <p>Mulțumim! Te-ai abonat cu succes la actualizări.</p>
+                    </div>
+
+                    <div class="whatsapp-section">
+                        <p>Vrei să interacționezi direct cu membrii comunității? Intră în grupul nostru de WhatsApp:</p>
+                        <a href="https://chat.whatsapp.com/linkdeinvitație" target="_blank" class="whatsapp-btn">Alătură-te pe WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+        </main>
+        <aside>
+            <p>Prin abonare, vei primi notificări despre cele mai noi oportunități, evenimente și resurse din comunitate.</p>
+        </aside>
+    </section>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="section">
+            <h3>Launch Romania</h3>
+            <p>Launch Romania este cea mai mare comunitate de fondatori tech din România, creată pentru a sprijini dezvoltarea inițiativelor antreprenoriale și a ecosistemului tech la nivel național.</p>
+        </div>
+
+        <div class="section">
+            <h3>Launch the Students</h3>
+            <p>Extensia Launch Romania, creată pentru studenți, ajută tinerii să devină viitori fondatori sau inovatori în tech, oferind acces la evenimente, workshop-uri, resurse și oportunități.</p>
+        </div>
+
+        <div class="section">
+            <h3>Linkuri Utile</h3>
+            <ul>
+                <li><a href="#despre-noi">Despre Noi</a></li>
+                <li><a href="#evenimente">Evenimente</a></li>
+                <li><a href="#resurse">Resurse</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="copyright">
+        &copy; 2024 8Mustard. Toate drepturile rezervate.
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/launchcommunity/" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/launch.romania/" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/company/launch-romania/?originalSubdomain=ro" target="_blank">LinkedIn</a>
+    </div>
+</footer>
+
+<script>
+    const form = document.getElementById('subscription-form');
+    const confirmation = document.getElementById('subscription-confirmation');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        confirmation.classList.remove('hidden');
+        form.reset();
+    });
+</script>
+<script src="javascript/navbar.js" defer></script>
+</body>
+</html>
